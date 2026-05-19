@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f8f9f5;
+    color: #333;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-weight: bold;
+    color: #464ba3;
+    font-size: 1.5rem;
+}
+
+.logo span {
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    position: relative;
+}
+
+nav a.active {
+    color: #464BA3FF;
+    border-bottom: 2px solid #464BA3FF;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon {
+    font-size: 1.2rem;
+    position: relative;
+    cursor: pointer;
+}
+
+
+.login-btn {
+    background: #464BA3FF;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    background: #f8f9f5;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text p {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero-text .green {
+    color: #464BA3FF;
+}
+
+.sub-text {
+    margin: 20px 0;
+    color: #555;
+}
+
+.shop-btn {
+    background: #464BA3FF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hero-image img {
+    width: 400px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #f9f9f9;
+    padding: 20px;
+}
+.shop {
+    display: flex;
+    gap: 20px;
+}
+.sidebar {
+    width: 250px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.sidebar h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+.sidebar ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+.sidebar ul li {
+    margin: 5px 0;
+    color: #555;
+}
+.sidebar ul li a {
+    color: #464BA3FF;
+    text-decoration: none;
+}
+.filter-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background: #464BA3FF;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.sale-banner {
+    margin-top: 20px;
+    text-align: center;
+}
+.sale-banner p.green {
+    color: #464BA3FF;
+    font-weight: bold;
+}
+.products {
+    flex: 1;
+}
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.tabs a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #333;
+}
+.tabs .active {
+    color: #464BA3FF;
+    font-weight: bold;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+.product-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+.product-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.product-card .price {
+    color: #464BA3FF;
+    font-weight: bold;
+}
+.product-card .old {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 5px;
+}
+.product-card .discount {
+    background: red;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 5px;
+    position: absolute;
+    margin-left: -10px;
+    margin-top: -10px;
+}
+
+.bottom-ads {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+.ad-card {
+    flex: 1;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.ad-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+.ad-card button {
+    margin-top: 10px;
+    background: #464BA3FF;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+}
+
+.s1 {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.s2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    padding: 20px;
+}
+
+.s3 {
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.s3 img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.s4 {
+    font-size: 0.9em;
+    color: #464BA3FF;
+}
+
+.s5 {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.s6 {
+    color: #555;
+}
+
+.s7 {
+    color: #464BA3FF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.s8 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    background: #eef6f1;
+    padding: 30px 20px;
+}
+
+.s9 {
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.s10 {
+    padding: 16px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.s10 input {
+    padding: 8px;
+    width: 70%;
+    margin-bottom: 8px;
+}
+
+.s11 {
+    padding: 8px 16px;
+    background: #464BA3FF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.s12 {
+    background: #dff0e2;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.s13, .s14, .s15 {
+    font-size: 0.9em;
+}
+
+.s13 address {
+    margin: 8px 0;
+}
+
+.s14 ul, .s15 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.s14 li, .s15 a {
+    margin: 6px 0;
+}
+
+.s16 a {
+    margin-right: 8px;
+    text-decoration: none;
+}
+
